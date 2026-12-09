@@ -429,6 +429,23 @@ span.highlight {
     margin-bottom: 24px;
 }
 
+/* ---- Highlighted publications ---- */
+.pub-row.highlight>td {
+    background-color: #f7f1e3;
+}
+
+.pub-row.highlight>td:first-child {
+    border-radius: 10px 0 0 10px;
+}
+
+.pub-row.highlight>td:last-child {
+    border-radius: 0 10px 10px 0;
+}
+
+.pub-row.highlight img {
+    border-radius: 6px;
+}
+
 /* ---- Mobile Layout Fixers ---- */
 @media screen and (max-width: 768px) {
     .profile-row {
@@ -466,6 +483,18 @@ span.highlight {
     .pub-row>td:first-child {
         text-align: center;
         padding-bottom: 5px !important;
+    }
+
+    .pub-row.highlight {
+        margin: 8px 0;
+    }
+
+    .pub-row.highlight>td:first-child {
+        border-radius: 10px 10px 0 0;
+    }
+
+    .pub-row.highlight>td:last-child {
+        border-radius: 0 0 10px 10px;
     }
 
     .pub-row>td:first-child img {

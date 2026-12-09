@@ -220,7 +220,7 @@ img.pix, video.pix { image-rendering: pixelated; }
 }
 
 /* hero extras, image flow, prompt pair */
-.equal { font-size: .9rem; color: var(--muted); margin: .45rem 0 0; }
+.author-block.equal { color: var(--muted); }
 .flow { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px; align-items: start; }
 .flow .arrow { align-self: center; margin-top: -2.4rem; text-align: center; color: #8a909b; width: 52px; }
 .flow .arrow span { display: block; font-size: .78rem; line-height: 1.2; margin-bottom: 2px; }
