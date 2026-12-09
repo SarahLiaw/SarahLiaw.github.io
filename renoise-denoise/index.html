@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control</title>
-  <meta name="description" content="When the condition of a pretrained generator changes, renoising the current sample to strength s and denoising it under the new condition is a single training-free primitive for generative control across images, video, language and robot plans.">
+  <meta name="description" content="When the condition of a pretrained generator changes, renoising the current sample to strength s and denoising it under the new condition is one training-free procedure for generative control across images, video, language and robot plans.">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Noto+Sans|Castoro">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/site.css">
@@ -39,22 +39,22 @@
       <span class="author-block"><a href="https://faculty.cc.gatech.edu/~vdbrand/">Jan van den Brand</a><sup>2</sup>,</span>
       <span class="author-block"><a href="https://jakeabernethy.github.io">Jacob Abernethy</a><sup>1,2</sup></span>
     </div>
-    <div class="publication-authors">
+    <div class="publication-authors affil">
       <span class="author-block"><sup>1</sup>Google Research</span>
       <span class="author-block"><sup>2</sup>Georgia Tech</span>
       <span class="author-block"><sup>3</sup>Harvard University</span>
       <span class="author-block"><sup>4</sup>Caltech</span>
-      <span class="author-block equal"><sup>*</sup>Equal contribution</span>
     </div>
+    <p class="equal"><sup>*</sup>Equal contribution</p>
     <div class="publication-links">
       <a class="button" href="https://arxiv.org/abs/2612.11776" data-link="arxiv"><i class="ai ai-arxiv" aria-hidden="true"></i><span>arXiv</span></a>
       <a class="button" href="https://github.com/emiletimothy/renoise-denoise" data-link="code"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>Code</span></a>
     </div>
-    <p class="tldr"><b>TLDR:</b> When the condition changes, reuse the existing sample with no training. One primitive covers images, video, language and robots.</p>
+    <p class="tldr"><b>TLDR:</b> When the condition changes, reuse the existing sample with no training, across images, video, language and robots.</p>
   </div>
 </section>
 
-<section class="section" id="how" data-nav="how">
+<section class="section band how" id="how" data-nav="how">
   <div class="container content">
     <h3 class="title center">How It Works</h3>
     <p class="lead">Renoise \(X\) to strength \(s\), then denoise it under the new condition \(c'\).<br>\(s = 0\) keeps \(X\), and \(s = 1\) regenerates.</p>

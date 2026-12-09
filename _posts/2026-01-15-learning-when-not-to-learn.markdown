@@ -4,6 +4,7 @@ title:  "Learning When Not to Learn: Risk-Sensitive Abstention in Bandits with U
 date:   2026-01-15 00:00:00 +00:00
 image: images/learning-when-not-learn.png
 categories: research
+highlight: true
 authors: "<strong>Sarah Liaw*</strong>, Benjamin Plaut*"
 bibtex: |
   @misc{liaw2025learninglearnrisksensitiveabstention,

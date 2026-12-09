@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control"
-date:   2026-10-21 00:00:00 +00:00
+date:   2026-11-20 00:00:00 +00:00
 image: images/renoise-denoise.png
 categories: research
 highlight: true
@@ -17,7 +17,7 @@ bibtex: |
         url={https://arxiv.org/abs/2612.11776},
   }
 venue: "arXiv preprint"
-tldr: "When the condition changes, partially renoise the existing sample and denoise it under the new condition. One training-free primitive covers images, video, language and robots."
+tldr: "When the condition changes, partially renoise the existing sample and denoise it under the new condition. This training-free procedure works across images, video, language and robots."
 paper: https://arxiv.org/abs/2612.11776
 blog: https://sarahliaw.github.io/renoise-denoise/
 ---

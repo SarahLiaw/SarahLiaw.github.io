@@ -220,7 +220,8 @@ img.pix, video.pix { image-rendering: pixelated; }
 }
 
 /* hero extras, image flow, prompt pair */
-.author-block.equal { color: var(--muted); }
+.publication-authors.affil { font-size: 1.05rem; color: var(--muted); }
+.equal { font-size: .85rem; color: var(--muted); margin: .35rem 0 0; }
 .flow { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px; align-items: start; }
 .flow .arrow { align-self: center; margin-top: -2.4rem; text-align: center; color: #8a909b; width: 52px; }
 .flow .arrow span { display: block; font-size: .78rem; line-height: 1.2; margin-bottom: 2px; }
@@ -265,6 +266,11 @@ img.pix, video.pix { image-rendering: pixelated; }
 .eyebrow span::before { content: "\00b7"; margin: 0 .45rem 0 .05rem; }
 
 .band figure { margin-top: 1.1rem; }
+
+/* How It Works: a sand band of its own, white cards keep their modality color as a top stripe */
+.how { --tint: #f5eee0; }
+.how .mcard { background: #fff; border-top: 3px solid var(--accent); }
+.how .mpair.text .q { background: var(--tint); }
 
 h3.title.center { text-align: center; }
 .content p.lead { text-align: center; font-size: 1.08rem; color: var(--text); margin: 0 auto .25rem; max-width: 42rem; }

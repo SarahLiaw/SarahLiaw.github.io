@@ -185,10 +185,14 @@
         <table
           style="width:100%;border:0px;border-spacing:0px 8px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 
+          {% comment %} pinned posts (pin: true) first, then the rest newest first {% endcomment %}
+          {% for pass in (1..2) %}
           {% for post in site.posts %}
+          {% if pass == 1 and post.pin %}{% assign show = true %}{% elsif pass == 2 and post.pin != true %}{% assign show = true %}{% else %}{% assign show = false %}{% endif %}
+          {% if show %}
           {% for cat in post.categories %}
           {% if cat == 'research' %}
-          <tr class="pub-row{% if post.highlight %} highlight{% endif %}">
+          <tr class="pub-row{% if post.highlight %} highlight{% endif %}{% if post.featured %} featured{% endif %}">
             <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
               {% if post.image %}
               <img src="{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
@@ -249,6 +253,8 @@
 
             </td>
           </tr>
+          {% endif %}
+          {% endfor %}
           {% endif %}
           {% endfor %}
           {% endfor %}

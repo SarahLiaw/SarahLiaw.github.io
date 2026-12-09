@@ -429,9 +429,9 @@ span.highlight {
     margin-bottom: 24px;
 }
 
-/* ---- Highlighted publications ---- */
+/* ---- Highlighted publications: sand boxes, the same sand as the project pages' bands ---- */
 .pub-row.highlight>td {
-    background-color: #f7f1e3;
+    background-color: #f5eee0;
 }
 
 .pub-row.highlight>td:first-child {
@@ -444,6 +444,24 @@ span.highlight {
 
 .pub-row.highlight img {
     border-radius: 6px;
+}
+
+/* featured: a framed sand card with a colored top stripe and a larger title */
+.pub-row.featured>td {
+    border-top: 3px solid #b8862b;
+    border-bottom: 1px solid #e3d3b3;
+}
+
+.pub-row.featured>td:first-child {
+    border-left: 1px solid #e3d3b3;
+}
+
+.pub-row.featured>td:last-child {
+    border-right: 1px solid #e3d3b3;
+}
+
+.pub-row.featured .papertitle {
+    font-size: 16px !important;
 }
 
 /* ---- Mobile Layout Fixers ---- */
@@ -495,6 +513,16 @@ span.highlight {
 
     .pub-row.highlight>td:last-child {
         border-radius: 0 0 10px 10px;
+    }
+
+    .pub-row.featured>td:first-child {
+        border-right: 1px solid #e3d3b3;
+        border-bottom: 0;
+    }
+
+    .pub-row.featured>td:last-child {
+        border-left: 1px solid #e3d3b3;
+        border-top: 0;
     }
 
     .pub-row>td:first-child img {
