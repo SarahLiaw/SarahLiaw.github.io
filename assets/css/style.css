@@ -446,7 +446,7 @@ span.highlight {
     border-radius: 6px;
 }
 
-/* featured: a framed sand card with a colored top stripe and a larger title */
+/* featured: a framed sand card with a colored top stripe */
 .pub-row.featured>td {
     border-top: 3px solid #b8862b;
     border-bottom: 1px solid #e3d3b3;
@@ -458,10 +458,6 @@ span.highlight {
 
 .pub-row.featured>td:last-child {
     border-right: 1px solid #e3d3b3;
-}
-
-.pub-row.featured .papertitle {
-    font-size: 16px !important;
 }
 
 /* ---- Mobile Layout Fixers ---- */
