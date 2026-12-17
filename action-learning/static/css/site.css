@@ -64,6 +64,7 @@ section[id] { scroll-margin-top: 4.25rem; }
 }
 .publication-authors { font-family: var(--title-font); font-size: 1.25rem; color: var(--text); }
 .publication-authors + .publication-authors { margin-top: .25rem; }
+.publication-venue { font-family: var(--title-font); font-size: 1.25rem; font-weight: 600; color: var(--text); margin-top: .5rem; }
 .author-block { display: inline-block; margin: 0 .3rem; }
 .publication-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1.5rem; }
 .button {
@@ -124,7 +125,7 @@ footer {
   .navbar { gap: 1.25rem; font-size: 1rem; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
   .navbar .ext { display: none; }
   section[id] { scroll-margin-top: 3.5rem; }
-  .publication-authors, .tldr { font-size: 1.1rem; }
+  .publication-authors, .publication-venue, .tldr { font-size: 1.1rem; }
   .figure-pair { grid-template-columns: 1fr; }
   .content .justified { text-align: left; }
 }

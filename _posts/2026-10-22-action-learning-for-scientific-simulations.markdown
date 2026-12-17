@@ -18,7 +18,8 @@ bibtex: |
         primaryClass={cs.LG},
         url={https://arxiv.org/abs/2610.31585},
   }
-venue: "arXiv preprint"
+venue: "ICLR"
+year: 2027
 tldr: "Learn the stochastic action of a system directly from trajectory samples, then reuse it for path inference, mechanism steering, constraints and sampling."
 paper: https://arxiv.org/abs/2610.31585v1
 blog: https://sarahliaw.github.io/action-learning/

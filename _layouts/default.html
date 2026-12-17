@@ -203,7 +203,8 @@
               <br>
               {{post.authors}}
               <br>
-              <em>{{post.venue}}</em>, {{ post.date | date: "%Y" }}
+              {% assign pub_year = post.date | date: "%Y" %}{% if post.year %}{% assign pub_year = post.year %}{% endif %}
+              <em>{{post.venue}}</em>, {{ pub_year }}
               <br>
               <a href="javascript:void(0)" onclick="toggleAbstract('abs-{{ post.title | slugify }}')">abstract</a> /
               {% if post.paper %}
