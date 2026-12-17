@@ -102,6 +102,32 @@ h4.subtitle { font-family: var(--body-font); font-size: 1.15rem; font-weight: 60
 .eq-narrow { display: none; }
 mjx-container[display="true"] { margin: .4em 0 !important; }
 
+/* story sections: label, claim headline, one sentence, then the figure */
+.story { padding-block: 4.5rem; }
+h3.headline { font-family: var(--title-font); font-size: 2rem; font-weight: 600; line-height: 1.15; color: var(--strong);
+  margin: 0 0 .75rem; text-wrap: balance; }
+.content .lede { font-size: 1.15rem; line-height: 1.6; margin: 0 0 1rem; color: var(--text); text-wrap: pretty; }
+.content .lede.small { font-size: 1.05rem; color: var(--muted); }
+.story > .content > .eq { text-align: center; font-size: 1.1em; margin: 1.5rem 0; }
+.story figure { margin-top: 2.25rem; }
+.cards { display: grid; gap: 1rem; }
+.card { min-width: 0; border: 1px solid var(--frame); border-radius: 10px; padding: 1.25rem 1.5rem; background: #fff; text-align: left; }
+.card h4 { font-family: var(--title-font); font-size: 1.15rem; font-weight: 600; color: var(--strong); margin: 0 0 .4rem; }
+.card p { margin: 0 0 .5rem; }
+.card .note { color: var(--muted); font-size: .95rem; margin: 0; }
+.card .eq { text-align: center; margin: .75rem 0; }
+.limits { margin: 2rem 0 0; }
+.limits ul { margin: 0; color: var(--text); }
+.limits li:last-child { margin-bottom: 0; }
+details.fold { margin: 1.25rem 0 0; }
+details.fold > summary { display: table; margin: 0; cursor: pointer; list-style: none; padding: .45rem 1.1rem;
+  border: 1px solid var(--frame); border-radius: 9999px; color: var(--link); font-size: 1rem; user-select: none; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after { content: " +"; }
+details.fold[open] > summary::after { content: " \2212"; }
+details.fold[open] > summary { margin-bottom: 1.25rem; }
+@media (max-width: 600px) { .card { padding: 1rem; } .card .eq { font-size: .72em; } }
+
 /* BibTeX */
 .bib { position: relative; }
 pre {
@@ -128,6 +154,9 @@ footer {
   .publication-authors, .publication-venue, .tldr { font-size: 1.1rem; }
   .figure-pair { grid-template-columns: 1fr; }
   .content .justified { text-align: left; }
+  h3.headline { font-size: 1.6rem; }
+  .content .lede { font-size: 1.05rem; }
+  .story { padding-block: 3rem; }
 }
 
 @media (max-width: 600px) {
